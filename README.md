@@ -29,6 +29,8 @@ Los enlaces y fechas de descarga están en `data/fuentes.md`.
 
 - **Periodo.** El análisis empieza en 2018 porque la serie anterior del Banco Central usa otra canasta y ordena los hogares por gasto, no por ingreso.
 - **Reclasificación de empresas (2021).** La Resolución 01/2021 cambió los criterios de tamaño y creó la categoría de microempresa. "Pequeña" no designa al mismo grupo antes y después de julio de 2021.
+- - **Datos retropolados.** Los costos de enero de 2018 a septiembre de 2020 son estimaciones del Banco Central, calculadas con las variaciones de los quintiles de gasto de la base anterior. La serie por quintiles de ingreso inicia en octubre de 2020.
+- **Qué mide la canasta.** Refleja el gasto de los hogares en la ENGIH 2018, actualizado con el IPC. No es una línea de pobreza ni un presupuesto mínimo.
 
 ## Cómo reproducirlo
 
