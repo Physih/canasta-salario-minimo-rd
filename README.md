@@ -2,13 +2,18 @@
 
 Análisis exploratorio de cuánto cubre un salario mínimo del costo de la canasta familiar, con datos públicos del Banco Central y del Comité Nacional de Salarios.
 
-**Estado:** en desarrollo (recolección de datos).
+**Estado:** completo (datos hasta noviembre de 2026).
 
 ## Pregunta
 
 ¿Qué porcentaje del costo de la canasta de los quintiles 1, 2 y 3 cubre el salario mínimo de las empresas grandes y pequeñas del sector privado no sectorizado, y cómo cambió esa cobertura entre 2018 y 2026?
 
     cobertura (%) = salario mínimo mensual / costo mensual de la canasta × 100
+
+## Resultados 
+**En noviembre de 2026, el salario mínimo de empresa grande equivale al 99.6% del costo de la canasta del quintil 1, y el de empresa pequeña, al 61.2%.** Desde enero de 2018 la cobertura aumentó en las seis combinaciones analizadas, pero ninguno de los dos salarios cubrió la canasta de los quintiles 2 y 3 en ningún mes.
+![Cobertura con el salario de empresa grande](figures/cobertura_grande.png)
+![Cobertura con el salario de empresa pequeña](figures/cobertura_pequena.png)
 
 ## Supuestos
 
@@ -44,3 +49,4 @@ Después, ejecutar los notebooks de `notebooks/` en orden numérico.
     data/processed/   datos generados por el código
     data/fuentes.md   enlaces y fechas de descarga
     notebooks/        análisis
+    figures/          gráfica 
